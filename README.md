@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Protecting Astronaut Health. Predicting Risks. Enabling Safer Space Exploration.</b>
+  <b>Protecting Astronaut Health. Predicting Risks.Enabling Safer Space Exploration.</b>
 </p>
 
 <p align="center">
@@ -194,5 +194,4 @@ ASTRA-CARE envisions a future where health intelligence, predictive technologies
   <b>ASTRA-CARE</b><br/>
   <sub>ADVANCING THE FUTURE OF ASTRONAUT HEALTH INTELLIGENCE</sub>
 </p>
-
 
